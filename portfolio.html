@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Sirus</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: radial-gradient(circle at 30% 10%, #0b1120, #111827);
+            min-height: 100vh;
+            padding: 80px 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+        }
+        .card {
+            background: rgba(255,255,255,0.05);
+            backdrop-filter: blur(12px);
+            border-radius: 30px;
+            padding: 20px;
+            width: 280px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-10px) scale(1.02);
+        }
+        .card img {
+            width: 100%;
+            border-radius: 20px;
+            margin-bottom: 15px;
+        }
+        h2 {
+            color: #f97316;
+            margin-bottom: 10px;
+        }
+        p {
+            color: #cbd5e6;
+            font-size: 0.9rem;
+        }
+        h1 {
+            text-align: center;
+            color: white;
+            margin-bottom: 40px;
+            font-size: 2.5rem;
+            text-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        }
+        .nav {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(0,0,0,0.6);
+            backdrop-filter: blur(8px);
+            padding: 10px 20px;
+            border-radius: 50px;
+            z-index: 100;
+        }
+        .nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+        }
+        .nav a:hover { color: #f97316; }
+        @media (max-width: 650px) {
+            .card { width: 90%; }
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="contact.html">Contact</a>
+    </div>
+    <h1>✨ Karya Saya ✨</h1>
+    <div class="container">
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200?text=Proyek+Catatan" alt="Aplikasi Catatan">
+            <h2>Aplikasi Catatan</h2>
+            <p>Web sederhana untuk mencatat kegiatan harian. Dibuat dengan HTML, CSS, JavaScript.</p>
+        </div>
+        <div class="card">
+            <img src="https://via.placeholder.com/300x200?text=Portofolio+3D" alt="Portofolio 3D">
+            <h2>Website Portofolio 3D</h2>
+            <p>Proyek ini sendiri. Menggunakan efek 3D dan desain modern.</p>
+        </div>
+    </div>
+</body>
+</html>
